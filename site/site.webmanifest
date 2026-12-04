@@ -1,0 +1,11 @@
+{
+  "name": "UNILUMEN s.r.o.",
+  "short_name": "UNILUMEN",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#202C34",
+  "background_color": "#ffffff",
+  "display": "browser"
+}
